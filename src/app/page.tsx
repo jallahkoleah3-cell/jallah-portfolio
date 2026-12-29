@@ -42,7 +42,7 @@ const projects = [
     description:
       "A personal finance application designed to help users manage expenses, organize budgets and understand their spending.",
     technologies: ["JavaScript", "React", "Next.js"],
-    status: "Planned",
+    status: "In Progress",
   },
   {
     number: "02",
